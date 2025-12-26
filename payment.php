@@ -26,6 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     try {
         // Begin transaction
+        //
         $conn->beginTransaction();
         
         // Sanitize cart data by removing any links
